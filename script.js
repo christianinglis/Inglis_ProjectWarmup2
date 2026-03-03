@@ -1,6 +1,6 @@
 function describeRoom(roomName) {
     if (roomName === "entrance") {
-        return "The entrnce is dark and covered in dust.";
+        return "The entrance is dark and covered in dust.";
     } else if (roomName === "hallway") {
         return "The hallway feels long and creepy with flickering lights.";
     } else if (roomName === "kitchen") {
