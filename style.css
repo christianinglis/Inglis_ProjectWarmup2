@@ -1,0 +1,17 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#scene-image {
+    width: 400px;
+    margin: 20px auto;
+    display: block;
+}
+
+#scene-text {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 18px;
+}

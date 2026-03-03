@@ -47,3 +47,15 @@ let storyNodes = [
         choices: ["Enter the bedroom", "Go back downstairs"]
     }
 ];
+
+function displayNode(index) {
+    let node = storyNodes[index];
+
+    let imageElement = document.getElementById("scene-image");
+    let textElement = document.getElementById("scene-text");
+
+    imageElement.src = node.image;
+    textElement.textContent = node.text;
+}
+
+displayNode(0);
